@@ -209,6 +209,7 @@ const WatchPage = () => {
 								text-white rounded-full'
 								onClick={scrollLeft}
 							/>
+							
 						</div>
 					</div>
 				)}
